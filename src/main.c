@@ -1,18 +1,25 @@
 #include "log_parser.h"
+#include "filter.h"
 #include <dirent.h>
 #include <sys/stat.h>
 
 void print_usage(const char* program_name) {
-    printf("CAST Log Analyzer v1.0\n\n");
+    printf("CAST Log Analyzer v2.0\n\n");
     printf("Usage: %s [OPTIONS]\n\n", program_name);
     printf("Options:\n");
     printf("  -f <file>      Analyze a single log file\n");
     printf("  -d <directory> Analyze all .log files in directory\n");
     printf("  -o <output>    Write report to file (default: stdout)\n");
+    printf("  -l <level>     Filter by log level (ERROR, WARNING, INFO)\n");
+    printf("  -k <keyword>   Filter by keyword (case-insensitive)\n");
+    printf("  -s <time>      Start time filter (YYYY-MM-DD HH:MM:SS.mmm)\n");
+    printf("  -e <time>      End time filter (YYYY-MM-DD HH:MM:SS.mmm)\n");
     printf("  -h, --help     Show this help message\n\n");
     printf("Examples:\n");
     printf("  %s -f analyze.log\n", program_name);
     printf("  %s -d ./logs -o report.txt\n", program_name);
+    printf("  %s -f analyze.log -l ERROR\n", program_name);
+    printf("  %s -f analyze.log -k \"SQL Analyzer\"\n", program_name);
     printf("\n");
 }
 
@@ -21,7 +28,7 @@ int is_log_file(const char* filename) {
     return ext && strcmp(ext, ".log") == 0;
 }
 
-int process_directory(const char* dirpath, AnalysisStats* stats) {
+int process_directory(const char* dirpath, AnalysisStats* stats, const FilterConfig* filter) {
     DIR* dir = opendir(dirpath);
     if (!dir) {
         fprintf(stderr, "Error: Cannot open directory %s\n", dirpath);
@@ -42,8 +49,14 @@ int process_directory(const char* dirpath, AnalysisStats* stats) {
             struct stat st;
             if (stat(filepath, &st) == 0 && S_ISREG(st.st_mode)) {
                 printf("  Processing: %s\n", entry->d_name);
-                if (process_log_file(filepath, stats) == 0) {
-                    files_processed++;
+                if (filter) {
+                    if (process_log_file_with_filter(filepath, stats, filter) == 0) {
+                        files_processed++;
+                    }
+                } else {
+                    if (process_log_file(filepath, stats) == 0) {
+                        files_processed++;
+                    }
                 }
             }
         }
@@ -65,6 +78,11 @@ int main(int argc, char* argv[]) {
     const char* input_dir = NULL;
     const char* output_file = NULL;
 
+    /* Initialize filter */
+    FilterConfig filter;
+    init_filter(&filter);
+    int use_filter = 0;
+
     /* Parse command line arguments */
     for (int i = 1; i < argc; i++) {
         if (strcmp(argv[i], "-f") == 0 && i + 1 < argc) {
@@ -73,6 +91,22 @@ int main(int argc, char* argv[]) {
             input_dir = argv[++i];
         } else if (strcmp(argv[i], "-o") == 0 && i + 1 < argc) {
             output_file = argv[++i];
+        } else if (strcmp(argv[i], "-l") == 0 && i + 1 < argc) {
+            filter.min_level = get_log_level(argv[++i]);
+            filter.use_level_filter = 1;
+            use_filter = 1;
+        } else if (strcmp(argv[i], "-k") == 0 && i + 1 < argc) {
+            strncpy(filter.keyword, argv[++i], sizeof(filter.keyword) - 1);
+            filter.use_keyword_filter = 1;
+            use_filter = 1;
+        } else if (strcmp(argv[i], "-s") == 0 && i + 1 < argc) {
+            strncpy(filter.start_time, argv[++i], sizeof(filter.start_time) - 1);
+            filter.use_time_filter = 1;
+            use_filter = 1;
+        } else if (strcmp(argv[i], "-e") == 0 && i + 1 < argc) {
+            strncpy(filter.end_time, argv[++i], sizeof(filter.end_time) - 1);
+            filter.use_time_filter = 1;
+            use_filter = 1;
         } else if (strcmp(argv[i], "-h") == 0 || strcmp(argv[i], "--help") == 0) {
             print_usage(argv[0]);
             return 0;
@@ -85,17 +119,44 @@ int main(int argc, char* argv[]) {
         return 1;
     }
 
+    /* Print filter info */
+    if (use_filter) {
+        printf("Applying filters:\n");
+        if (filter.use_level_filter) {
+            printf("  Level: %s and above\n", log_level_to_string(filter.min_level));
+        }
+        if (filter.use_keyword_filter) {
+            printf("  Keyword: \"%s\"\n", filter.keyword);
+        }
+        if (filter.use_time_filter) {
+            if (strlen(filter.start_time) > 0) {
+                printf("  Start time: %s\n", filter.start_time);
+            }
+            if (strlen(filter.end_time) > 0) {
+                printf("  End time: %s\n", filter.end_time);
+            }
+        }
+        printf("\n");
+    }
+
     /* Initialize statistics */
     AnalysisStats stats;
     init_stats(&stats);
 
     /* Process input */
     int result = 0;
+    FilterConfig* filter_ptr = use_filter ? &filter : NULL;
+
     if (input_file) {
-        printf("Analyzing file: %s\n\n", input_file);
-        result = process_log_file(input_file, &stats);
+        printf("Analyzing file: %s\n", input_file);
+        if (filter_ptr) {
+            result = process_log_file_with_filter(input_file, &stats, filter_ptr);
+        } else {
+            result = process_log_file(input_file, &stats);
+        }
+        printf("\n");
     } else if (input_dir) {
-        result = process_directory(input_dir, &stats);
+        result = process_directory(input_dir, &stats, filter_ptr);
     }
 
     if (result != 0) {
