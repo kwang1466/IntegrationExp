@@ -1,0 +1,1308 @@
+2026-01-30 09:20:36.000 [INFO] Using arguments:
+                            RunAnalysis
+                            -connectionProfile: fieldlog_castsa_mngt on CastStorageService _ FSCASTDB01:2284
+                            -logFilePath: E:\CAST\PROGRAMDATA\CAST\Logs\FSI.Mobile.Castsa\CAST-MS-RunAnalysis-20260130-092034.log
+                            -appli: FSI.Mobile.Castsa
+                            -logRootPath: E:\CAST\PROGRAMDATA\CAST\Logs
+                            -temporaryPath: E:\CAST\PROGRAMDATA\CAST\CASTMS
+                            -workingPath: E:\CAST\PROGRAMDATA\CAST\CASTMS
+2026-01-30 09:20:36.000 [INFO] Log file : E:\CAST\PROGRAMDATA\CAST\Logs\FSI.Mobile.Castsa\CAST-MS-RunAnalysis-20260130-092034.log
+2026-01-30 09:20:36.000 [INFO] Loading ini file: E:\CAST\8.3\CastGlobalSettings.ini
+2026-01-30 09:20:38.000 [INFO] Initializing logging context in a new thread for parent thread 1. Logging.runInNewThreadContext should be used instead
+                          Using E:\CAST\ProgramData\CAST\8.3 as <all users dir>
+                          Scanning E:\CAST\ProgramData\CAST\Extensions for downloaded extensions
+2026-01-30 09:20:40.000 [INFO] load from database done in 924 ms.
+2026-01-30 09:20:40.000 [INFO] Server 'FSCASTDB01:2284,postgres on CastStorageService' found
+2026-01-30 09:20:53.000 [INFO] Environment
+                            Product: CAST-MS
+                            Version: 8.3.60.1
+                            Connection: fieldlog_castsa_mngt on CastStorageService _ FSCASTDB01:2284
+                            Log file path: E:\CAST\PROGRAMDATA\CAST\Logs\FSI.Mobile.Castsa\CAST-MS-RunAnalysis-20260130-092034.log
+2026-01-30 09:20:53.000 [INFO] Running action: Execute Analysis for one or all applications
+2026-01-30 09:20:53.000 [INFO] Section.run Execute Analysis for one or all applications
+2026-01-30 09:20:53.000 [INFO] starting Task Synchronize Services
+2026-01-30 09:20:53.000 [INFO] No associated log file
+2026-01-30 09:20:53.000 [INFO] document saved
+2026-01-30 09:20:54.000 [INFO] document saved
+2026-01-30 09:20:54.000 [INFO] Loading ini file: E:\CAST\ProgramData\CAST\8.3\CWProfileConnection.INI
+2026-01-30 09:20:54.000 [INFO] UserProject "FSI.Mobile.Castsa" saved in fieldlog_castsa_local
+2026-01-30 09:20:54.000 [INFO] document saved
+2026-01-30 09:20:54.000 [INFO] Registering Client Job My Source file based execution unit
+2026-01-30 09:20:54.000 [WARNING] At least one cycle was detected in the dependencies between analysis units. More details follow when in debug mode.
+2026-01-30 09:20:54.000 [INFO] Registering Server Job AUTO-UA-SQL
+2026-01-30 09:20:54.000 [INFO] Registering Client Job HTML5
+2026-01-30 09:20:54.000 [INFO] document saved
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:20:54.000 [INFO] Dependency from Universal  / Universal to Universal  / Universal could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from Universal  / Universal to .NET  / .NET could not be added using Classpath
+2026-01-30 09:20:54.000 [INFO] Dependency from Universal  / Universal to Universal  / Universal could not be added using Classpath
+                          - JOBSETTINGS Path: E:\CAST\PROGRAMDATA\CAST\CASTMS\LISA\5638cc64ebca4739bfec838579680630\Scrab6bfd5d8ced46b0871fd1a1b111ab33\JobSettings.xml
+                          - JOBSETTINGS Path: E:\CAST\PROGRAMDATA\CAST\CASTMS\LISA\5638cc64ebca4739bfec838579680630\Scr708e2f84f1cb4715a523184a5a3da241\JobSettings.xml
+                          - JOBSETTINGS Path: E:\CAST\PROGRAMDATA\CAST\CASTMS\LISA\5638cc64ebca4739bfec838579680630\Scr21abd74940e2449198d3b500d9a49c67\JobSettings.xml
+                          Job generation for Application "FSI.Mobile.Castsa"
+2026-01-30 09:21:22.000 [INFO] Processing job : My Source file based execution unit_52485
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Processing job : AUTO-UA-SQL_52463
+2026-01-30 09:21:22.000 [INFO] Dependency from Universal  / Universal to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from Universal  / Universal to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from Universal  / Universal to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Processing job : HTML5_52447
+2026-01-30 09:21:22.000 [INFO] Dependency from Universal  / Universal to .NET  / .NET was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from Universal  / Universal to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from Universal  / Universal to .NET  / .NET could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from Universal  / Universal to Universal  / Universal could not be added using Classpath
+2026-01-30 09:21:22.000 [INFO] Dependency from Universal  / Universal to .NET  / .NET could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] Dependency from Universal  / Universal to Universal  / Universal could not be added using Linker
+2026-01-30 09:21:22.000 [INFO] INITIAL ORDER OF JOBS:
+2026-01-30 09:21:22.000 [INFO] My Source file based execution unit_52485 [Connected saving mandatory]
+2026-01-30 09:21:22.000 [INFO] AUTO-UA-SQL_52463 [Connected saving mandatory]
+2026-01-30 09:21:22.000 [INFO] HTML5_52447 [Connected saving mandatory]
+2026-01-30 09:21:22.000 [INFO] SORTED ORDER OF JOBS:
+2026-01-30 09:21:22.000 [INFO] AUTO-UA-SQL_52463 [layer=0] [Connected saving mandatory]
+2026-01-30 09:21:22.000 [INFO] My Source file based execution unit_52485 [layer=1] [Connected saving mandatory]
+2026-01-30 09:21:22.000 [INFO] HTML5_52447 [layer=2] [Connected saving mandatory]
+2026-01-30 09:21:22.000 [INFO] SEQUENTIAL ANALYSIS LAYER 0 :
+2026-01-30 09:21:22.000 [INFO] Job 1 : [JOB_UNIVERSAL_ANALYZER]  AUTO-UA-SQL_52463 [Connected saving mandatory]
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : AUTO-UA-SQL
+2026-01-30 09:21:22.000 [INFO] SEQUENTIAL ANALYSIS LAYER 1 :
+2026-01-30 09:21:22.000 [INFO] Job 1 : [CAST_DotNet_Job_NewAnalyzer]  My Source file based execution unit_52485 [Connected saving mandatory]
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Services.Web
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : Demo
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.DataAccess.Common
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.EAccess.Data
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.EAccess.Web
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.Automation.Library.API
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.Automation.Library.UI
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.BLL
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.Common.Android.Library
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.Common.Domain.Library
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.Common.iOS.Library
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.CrossPlatform.Common.Library
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.DataModel
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.DomainModel
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.FL.Android
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.FL.Android.Shared
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.FL.Android.TestRunner
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.FL.Api
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.FL.CrossPlatform.Library
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.FL.CrossPlatform.Library.Tests.Integration
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.FL.Domain.Library
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.FL.Help.API
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.FL.iOS
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.FL.iOS.TestRunnerMaui
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.FLInt.Api
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.FLInt.Business
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.FLInt.BusinessContracts
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.FLInt.DataModel
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.FLInt.Proxy
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.FLInt.Repository
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.FLInt.RepositoryContracts
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.Repository
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.SD.Android
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.SD.Android.Shared
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.SD.Android.TestRunner
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.SD.Api
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.SD.CrossPlatform.Library
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.SD.Domain.Library
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.SD.iOS
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.SD.iOS.TestRunnerMaui
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.SDInt.Api
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.SDInt.Business
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.SDInt.BusinessContracts
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.SDInt.DataModel
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.SDInt.DatabaseMigration
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.SDInt.DomainModel
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.SDInt.Repository
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.SDInt.RepositoryContracts
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Mobile.Web
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Services.Admin
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Services.Business
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Services.Business.Foundation
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Services.Business.Utility
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Services.ClientUtils
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Services.Core
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Services.DataModel
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Services.DataModel.Foundation
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Services.Database
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Services.Foundation
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Services.Mapper
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Services.Mapper.Utility
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Services.Migrator
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Services.Mvc
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Services.Repository
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Services.Repository.Foundation
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Services.Repository.Utility
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Services.Web:dmtdevmicrosofttechno.DotNetWebSiteProject
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Settings.Direct
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Settings.Mobile
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Settings.P4CWorkflow
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSI.Settings.ServiceDispatch
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSL.Mobile.FL.ImageFetching.FunctionApp
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSL.Mobile.FL.ImageResizing.FunctionApp
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : FSL.Mobile.FL.SQLitePreProcessor.FunctionApp
+2026-01-30 09:21:22.000 [INFO] SEQUENTIAL ANALYSIS LAYER 2 :
+2026-01-30 09:21:22.000 [INFO] Job 1 : [JOB_UNIVERSAL_ANALYZER]  HTML5_52447 [Connected saving mandatory]
+2026-01-30 09:21:22.000 [INFO] AnalysisUnit : HTML5
+2026-01-30 09:21:22.000 [INFO] Dependency from Universal  / Universal to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET could not be added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from Universal  / Universal to .NET  / .NET was added using OMC
+2026-01-30 09:21:22.000 [INFO] Dependency from Universal  / Universal to Universal  / Universal was added using OMC
+2026-01-30 09:21:22.000 [INFO] document saved
+2026-01-30 09:21:22.000 [INFO] Task message: No Task message
+2026-01-30 09:21:22.000 [INFO] ending Task Synchronize Services
+2026-01-30 09:21:22.000 [INFO] starting Task Application "FSI.Mobile.Castsa"
+2026-01-30 09:21:22.000 [INFO] No associated log file
+2026-01-30 09:21:22.000 [INFO] starting Task Run extensions before analysis
+2026-01-30 09:21:22.000 [INFO] Log file: E:/CAST/PROGRAMDATA/CAST/Logs/FSI.Mobile.Castsa/Execute_Analysis_f_23504/BeforeApplicationExtensions-20260130-092053.castlog
+2026-01-30 09:21:22.000 [INFO] E:/CAST/8.3/ThirdParty/Python34/python.exe E:\CAST\8.3/ThirdParty/Python34/Lib/site-packages/cast/application/internal/run_plugins.py --log E:/CAST/PROGRAMDATA/CAST/Logs/FSI.Mobile.Castsa/Execute_Analysis_f_23504/BeforeApplicationExtensions-20260130-092053.castlog --application FSI.Mobile.Castsa --database postgresql --host FSCASTDB01 --port 2284 --kb-database-name postgres --user operator --password ****** --schema fieldlog_castsa_local --castdirectory E:\CAST\8.3 --event start_application --temporary E:\CAST\PROGRAMDATA\CAST\CASTMS\LTSA/5638cc64ebca4739bfec838579680630 --intermediate E:/CAST/PROGRAMDATA/CAST/CASTMS/LISA/5638cc64ebca4739bfec838579680630/ --report-path E:/CAST/PROGRAMDATA/CAST/CASTMS/LISA/5638cc64ebca4739bfec838579680630/reports_start_application.xml --mngt-database postgresql --mngt-host FSCASTDB01 --mngt-port 2284 --mngt-database-name postgres --mngt-user operator --mngt-password **** --mngt-schema fieldlog_castsa_mngt
+2026-01-30 09:21:22.000 [INFO] document saved
+2026-01-30 09:21:46.000 [INFO] No database update needed after RunPluginsBeforeApplication
+2026-01-30 09:21:46.000 [INFO] Task message: No Task message
+2026-01-30 09:21:46.000 [INFO] ending Task Run extensions before analysis
+2026-01-30 09:21:46.000 [INFO] starting Task Run analysis for 'FSI.Mobile.Castsa'
+2026-01-30 09:21:46.000 [INFO] No associated log file
+2026-01-30 09:21:46.000 [INFO] starting Task Clean dependency dataset
+2026-01-30 09:21:46.000 [INFO] No associated log file
+2026-01-30 09:21:46.000 [INFO] Task message: No Task message
+2026-01-30 09:21:46.000 [INFO] ending Task Clean dependency dataset
+2026-01-30 09:21:46.000 [INFO] starting Task Run SQL Analyzer "AUTO-UA-SQL_50951"
+2026-01-30 09:21:46.000 [INFO] Log file: E:/CAST/PROGRAMDATA/CAST/Logs/FSI.Mobile.Castsa/Execute_Analysis_f_23504/AUTO-UA-SQL_50951-20260130-092122.castlog
+                          - JOBSETTINGS Path: E:\CAST\PROGRAMDATA\CAST\CASTMS\LISA\5638cc64ebca4739bfec838579680630\Scrab6bfd5d8ced46b0871fd1a1b111ab33\JobSettings.xml
+2026-01-30 09:21:46.000 [INFO] E:/CAST/8.3/anarun.exe -CONNECT_PROFILE('FSCASTDB01:2284,postgres on CastStorageService.fieldlog_castsa_local') -RUN_AU(301,814070,'E:\CAST\PROGRAMDATA\CAST\CASTMS\LISA\5638cc64ebca4739bfec838579680630\Scrab6bfd5d8ced46b0871fd1a1b111ab33\JobSettings.xml') -MANAGED(301) -SESSION_ID(814070) -LOG('E:/CAST/PROGRAMDATA/CAST/Logs/FSI.Mobile.Castsa/Execute_Analysis_f_23504/AUTO-UA-SQL_50951-20260130-092122.castlog',TRUNCATE) -LARGESTORAGE('E:\CAST\PROGRAMDATA\CAST\CASTMS','E:\CAST\PROGRAMDATA\CAST\CASTMS','5638cc64ebca4739bfec838579680630/Scrab6bfd5d8ced46b0871fd1a1b111ab33') -LOGIN(,FOUNDATIONSOFT\svc_cast,) -APP(-NOGUI) -FINAL_UPDATE -NOPROGRESS -EXIT
+2026-01-30 09:21:52.000 [INFO] About to run SQL Analyzer job 'AUTOUASQL_52463'.
+2026-01-30 09:24:58.000 [INFO] Execution date=2026/01/30 15:24
+2026-01-30 09:24:58.000 [INFO] Execution duration=0 days, 00 hours, 03 mins, 06 secs
+2026-01-30 09:24:58.000 [INFO] Execution result=success
+2026-01-30 09:24:58.000 [INFO] Loading ini file: E:/CAST/TEMP/CAST/8.3/AMRunResult814070.INI
+2026-01-30 09:24:58.000 [INFO] Task message: No Task message
+2026-01-30 09:24:58.000 [INFO] ending Task Run SQL Analyzer "AUTO-UA-SQL_50951"
+2026-01-30 09:24:58.000 [INFO] starting Task Compute Analysis Unit full content for AUTO-UA-SQL
+2026-01-30 09:24:58.000 [INFO] No associated log file
+2026-01-30 09:25:01.000 [INFO] Task message: Number of objects selected : 2824
+2026-01-30 09:25:01.000 [INFO] ending Task Compute Analysis Unit full content for AUTO-UA-SQL
+2026-01-30 09:25:01.000 [INFO] starting Task Run metrics calculation for SQL Analyzer "AUTO-UA-SQL_50951"
+2026-01-30 09:25:01.000 [INFO] No associated log file
+2026-01-30 09:25:01.000 [INFO] E:/CAST/8.3/anarun.exe -CONNECT_PROFILE('FSCASTDB01:2284,postgres on CastStorageService.fieldlog_castsa_local') -RUN_METRICS(301,242,1) -LOG('E:/CAST/PROGRAMDATA/CAST/Logs/FSI.Mobile.Castsa/Execute_Analysis_f_23504/MA_AUTO-UA-SQL_50951-20260130-092501.castlog',USELOGFILE) -LARGESTORAGE('E:\CAST\PROGRAMDATA\CAST\CASTMS','E:\CAST\PROGRAMDATA\CAST\CASTMS','5638cc64ebca4739bfec838579680630\Scrab6bfd5d8ced46b0871fd1a1b111ab33') -LOGIN(,FOUNDATIONSOFT\svc_cast,) -APP(-NOGUI) -NOPROGRESS -EXIT
+2026-01-30 09:25:10.000 [INFO] Loading ini file: E:/CAST/TEMP/CAST/8.3/AMRunResult.INI
+2026-01-30 09:25:10.000 [INFO] Task message: No Task message
+2026-01-30 09:25:10.000 [INFO] ending Task Run metrics calculation for SQL Analyzer "AUTO-UA-SQL_50951"
+2026-01-30 09:25:10.000 [INFO] starting Task Compute dependency dataset
+2026-01-30 09:25:10.000 [INFO] No associated log file
+2026-01-30 09:25:10.000 [INFO] Task message: Number of objects selected : 9029
+2026-01-30 09:25:10.000 [INFO] ending Task Compute dependency dataset
+2026-01-30 09:25:10.000 [INFO] starting Task Run .NET Analyzer (New) "My Source file based execution unit_599"
+2026-01-30 09:25:10.000 [INFO] Log file: E:/CAST/PROGRAMDATA/CAST/Logs/FSI.Mobile.Castsa/Execute_Analysis_f_23504/Smart_job_599-20260130-092122.castlog
+                          - JOBSETTINGS Path: E:\CAST\PROGRAMDATA\CAST\CASTMS\LISA\5638cc64ebca4739bfec838579680630\Scr708e2f84f1cb4715a523184a5a3da241\JobSettings.xml
+2026-01-30 09:25:10.000 [INFO] E:/CAST/8.3/anarun.exe -CONNECT_PROFILE('FSCASTDB01:2284,postgres on CastStorageService.fieldlog_castsa_local') -RUN_AU(301,814068,'E:\CAST\PROGRAMDATA\CAST\CASTMS\LISA\5638cc64ebca4739bfec838579680630\Scr708e2f84f1cb4715a523184a5a3da241\JobSettings.xml') -MANAGED(301) -SESSION_ID(814068) -LOG('E:/CAST/PROGRAMDATA/CAST/Logs/FSI.Mobile.Castsa/Execute_Analysis_f_23504/Smart_job_599-20260130-092122.castlog',TRUNCATE) -LARGESTORAGE('E:\CAST\PROGRAMDATA\CAST\CASTMS','E:\CAST\PROGRAMDATA\CAST\CASTMS','5638cc64ebca4739bfec838579680630/Scr708e2f84f1cb4715a523184a5a3da241') -LOGIN(,FOUNDATIONSOFT\svc_cast,) -APP(-NOGUI) -FINAL_UPDATE -NOPROGRESS -EXIT
+2026-01-30 09:25:17.000 [INFO] About to run .NET Analyzer (New) job 'My Source file based execution unit_52485'.
+2026-01-30 10:08:10.000 [INFO] Execution date=2026/01/30 16:08
+2026-01-30 10:08:10.000 [INFO] Execution duration=0 days, 00 hours, 42 mins, 53 secs
+2026-01-30 10:08:10.000 [INFO] Execution result=success
+2026-01-30 10:08:11.000 [INFO] Loading ini file: E:/CAST/TEMP/CAST/8.3/AMRunResult814068.INI
+2026-01-30 10:08:11.000 [INFO] Task message: No Task message
+2026-01-30 10:08:11.000 [INFO] ending Task Run .NET Analyzer (New) "My Source file based execution unit_599"
+2026-01-30 10:08:11.000 [INFO] starting Task Clean dependency dataset
+2026-01-30 10:08:11.000 [INFO] No associated log file
+2026-01-30 10:08:11.000 [INFO] Task message: No Task message
+2026-01-30 10:08:11.000 [INFO] ending Task Clean dependency dataset
+2026-01-30 10:08:11.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Services.Web
+2026-01-30 10:08:11.000 [INFO] No associated log file
+2026-01-30 10:08:17.000 [INFO] Task message: Number of objects selected : 1174
+2026-01-30 10:08:17.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Services.Web
+2026-01-30 10:08:17.000 [INFO] starting Task Compute Analysis Unit full content for Demo
+2026-01-30 10:08:17.000 [INFO] No associated log file
+2026-01-30 10:08:18.000 [INFO] Task message: Number of objects selected : 215
+2026-01-30 10:08:18.000 [INFO] ending Task Compute Analysis Unit full content for Demo
+2026-01-30 10:08:18.000 [INFO] starting Task Compute Analysis Unit full content for Demo
+2026-01-30 10:08:18.000 [INFO] No associated log file
+2026-01-30 10:08:18.000 [INFO] Task message: Number of objects selected : 50
+2026-01-30 10:08:18.000 [INFO] ending Task Compute Analysis Unit full content for Demo
+2026-01-30 10:08:18.000 [INFO] starting Task Compute Analysis Unit full content for FSI.DataAccess.Common
+2026-01-30 10:08:18.000 [INFO] No associated log file
+2026-01-30 10:08:18.000 [INFO] Task message: Number of objects selected : 29
+2026-01-30 10:08:18.000 [INFO] ending Task Compute Analysis Unit full content for FSI.DataAccess.Common
+2026-01-30 10:08:18.000 [INFO] starting Task Compute Analysis Unit full content for FSI.EAccess.Data
+2026-01-30 10:08:18.000 [INFO] No associated log file
+2026-01-30 10:08:18.000 [INFO] Task message: Number of objects selected : 568
+2026-01-30 10:08:18.000 [INFO] ending Task Compute Analysis Unit full content for FSI.EAccess.Data
+2026-01-30 10:08:18.000 [INFO] starting Task Compute Analysis Unit full content for FSI.EAccess.Web
+2026-01-30 10:08:18.000 [INFO] No associated log file
+2026-01-30 10:08:18.000 [INFO] Task message: Number of objects selected : 312
+2026-01-30 10:08:18.000 [INFO] ending Task Compute Analysis Unit full content for FSI.EAccess.Web
+2026-01-30 10:08:18.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.Automation.Library.API
+2026-01-30 10:08:18.000 [INFO] No associated log file
+2026-01-30 10:08:19.000 [INFO] Task message: Number of objects selected : 5
+2026-01-30 10:08:19.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.Automation.Library.API
+2026-01-30 10:08:19.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.Automation.Library.UI
+2026-01-30 10:08:19.000 [INFO] No associated log file
+2026-01-30 10:08:19.000 [INFO] Task message: Number of objects selected : 218
+2026-01-30 10:08:19.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.Automation.Library.UI
+2026-01-30 10:08:19.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.BLL
+2026-01-30 10:08:19.000 [INFO] No associated log file
+2026-01-30 10:08:19.000 [INFO] Task message: Number of objects selected : 1
+2026-01-30 10:08:19.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.BLL
+2026-01-30 10:08:19.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.Common.Android.Library
+2026-01-30 10:08:19.000 [INFO] No associated log file
+2026-01-30 10:08:19.000 [INFO] Task message: Number of objects selected : 14
+2026-01-30 10:08:19.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.Common.Android.Library
+2026-01-30 10:08:19.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.Common.Domain.Library
+2026-01-30 10:08:19.000 [INFO] No associated log file
+2026-01-30 10:08:19.000 [INFO] Task message: Number of objects selected : 298
+2026-01-30 10:08:19.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.Common.Domain.Library
+2026-01-30 10:08:19.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.Common.iOS.Library
+2026-01-30 10:08:19.000 [INFO] No associated log file
+2026-01-30 10:08:20.000 [INFO] Task message: Number of objects selected : 10
+2026-01-30 10:08:20.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.Common.iOS.Library
+2026-01-30 10:08:20.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.CrossPlatform.Common.Library
+2026-01-30 10:08:20.000 [INFO] No associated log file
+2026-01-30 10:08:20.000 [INFO] Task message: Number of objects selected : 580
+2026-01-30 10:08:20.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.CrossPlatform.Common.Library
+2026-01-30 10:08:20.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.DataModel
+2026-01-30 10:08:20.000 [INFO] No associated log file
+2026-01-30 10:08:20.000 [INFO] Task message: Number of objects selected : 1
+2026-01-30 10:08:20.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.DataModel
+2026-01-30 10:08:20.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.DomainModel
+2026-01-30 10:08:20.000 [INFO] No associated log file
+2026-01-30 10:08:20.000 [INFO] Task message: Number of objects selected : 1
+2026-01-30 10:08:20.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.DomainModel
+2026-01-30 10:08:20.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.FL.Android
+2026-01-30 10:08:20.000 [INFO] No associated log file
+2026-01-30 10:08:21.000 [INFO] Task message: Number of objects selected : 8384
+2026-01-30 10:08:21.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.FL.Android
+2026-01-30 10:08:21.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.FL.Android.Shared
+2026-01-30 10:08:21.000 [INFO] No associated log file
+2026-01-30 10:08:21.000 [INFO] Task message: Number of objects selected : 961
+2026-01-30 10:08:21.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.FL.Android.Shared
+2026-01-30 10:08:21.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.FL.Android.TestRunner
+2026-01-30 10:08:21.000 [INFO] No associated log file
+2026-01-30 10:08:21.000 [INFO] Task message: Number of objects selected : 132
+2026-01-30 10:08:21.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.FL.Android.TestRunner
+2026-01-30 10:08:21.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.FL.Api
+2026-01-30 10:08:21.000 [INFO] No associated log file
+2026-01-30 10:08:21.000 [INFO] Task message: Number of objects selected : 1118
+2026-01-30 10:08:21.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.FL.Api
+2026-01-30 10:08:21.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.FL.CrossPlatform.Library
+2026-01-30 10:08:21.000 [INFO] No associated log file
+2026-01-30 10:08:22.000 [INFO] Task message: Number of objects selected : 2970
+2026-01-30 10:08:22.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.FL.CrossPlatform.Library
+2026-01-30 10:08:22.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.FL.CrossPlatform.Library.Tests.Integration
+2026-01-30 10:08:22.000 [INFO] No associated log file
+2026-01-30 10:08:22.000 [INFO] Task message: Number of objects selected : 56
+2026-01-30 10:08:22.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.FL.CrossPlatform.Library.Tests.Integration
+2026-01-30 10:08:22.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.FL.Domain.Library
+2026-01-30 10:08:22.000 [INFO] No associated log file
+2026-01-30 10:08:22.000 [INFO] Task message: Number of objects selected : 2659
+2026-01-30 10:08:22.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.FL.Domain.Library
+2026-01-30 10:08:22.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.FL.Help.API
+2026-01-30 10:08:22.000 [INFO] No associated log file
+2026-01-30 10:08:22.000 [INFO] Task message: Number of objects selected : 159
+2026-01-30 10:08:22.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.FL.Help.API
+2026-01-30 10:08:22.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.FL.iOS
+2026-01-30 10:08:22.000 [INFO] No associated log file
+2026-01-30 10:08:23.000 [INFO] Task message: Number of objects selected : 10145
+2026-01-30 10:08:23.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.FL.iOS
+2026-01-30 10:08:23.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.FL.iOS.TestRunnerMaui
+2026-01-30 10:08:23.000 [INFO] No associated log file
+2026-01-30 10:08:23.000 [INFO] Task message: Number of objects selected : 216
+2026-01-30 10:08:23.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.FL.iOS.TestRunnerMaui
+2026-01-30 10:08:23.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.FLInt.Api
+2026-01-30 10:08:23.000 [INFO] No associated log file
+2026-01-30 10:08:23.000 [INFO] Task message: Number of objects selected : 1121
+2026-01-30 10:08:23.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.FLInt.Api
+2026-01-30 10:08:23.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.FLInt.Business
+2026-01-30 10:08:23.000 [INFO] No associated log file
+2026-01-30 10:08:23.000 [INFO] Task message: Number of objects selected : 2086
+2026-01-30 10:08:23.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.FLInt.Business
+2026-01-30 10:08:23.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.FLInt.BusinessContracts
+2026-01-30 10:08:23.000 [INFO] No associated log file
+2026-01-30 10:08:23.000 [INFO] Task message: Number of objects selected : 636
+2026-01-30 10:08:23.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.FLInt.BusinessContracts
+2026-01-30 10:08:23.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.FLInt.DataModel
+2026-01-30 10:08:23.000 [INFO] No associated log file
+2026-01-30 10:08:24.000 [INFO] Task message: Number of objects selected : 2022
+2026-01-30 10:08:24.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.FLInt.DataModel
+2026-01-30 10:08:24.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.FLInt.Proxy
+2026-01-30 10:08:24.000 [INFO] No associated log file
+2026-01-30 10:08:24.000 [INFO] Task message: Number of objects selected : 88
+2026-01-30 10:08:24.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.FLInt.Proxy
+2026-01-30 10:08:24.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.FLInt.Repository
+2026-01-30 10:08:24.000 [INFO] No associated log file
+2026-01-30 10:08:24.000 [INFO] Task message: Number of objects selected : 1791
+2026-01-30 10:08:24.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.FLInt.Repository
+2026-01-30 10:08:24.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.FLInt.RepositoryContracts
+2026-01-30 10:08:24.000 [INFO] No associated log file
+2026-01-30 10:08:24.000 [INFO] Task message: Number of objects selected : 435
+2026-01-30 10:08:24.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.FLInt.RepositoryContracts
+2026-01-30 10:08:24.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.Repository
+2026-01-30 10:08:24.000 [INFO] No associated log file
+2026-01-30 10:08:24.000 [INFO] Task message: Number of objects selected : 1
+2026-01-30 10:08:24.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.Repository
+2026-01-30 10:08:24.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.SD.Android
+2026-01-30 10:08:24.000 [INFO] No associated log file
+2026-01-30 10:08:25.000 [INFO] Task message: Number of objects selected : 33
+2026-01-30 10:08:25.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.SD.Android
+2026-01-30 10:08:25.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.SD.Android.Shared
+2026-01-30 10:08:25.000 [INFO] No associated log file
+2026-01-30 10:08:25.000 [INFO] Task message: Number of objects selected : 6016
+2026-01-30 10:08:25.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.SD.Android.Shared
+2026-01-30 10:08:25.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.SD.Android.TestRunner
+2026-01-30 10:08:25.000 [INFO] No associated log file
+2026-01-30 10:08:25.000 [INFO] Task message: Number of objects selected : 167
+2026-01-30 10:08:25.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.SD.Android.TestRunner
+2026-01-30 10:08:25.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.SD.Api
+2026-01-30 10:08:25.000 [INFO] No associated log file
+2026-01-30 10:08:25.000 [INFO] Task message: Number of objects selected : 758
+2026-01-30 10:08:25.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.SD.Api
+2026-01-30 10:08:25.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.SD.CrossPlatform.Library
+2026-01-30 10:08:25.000 [INFO] No associated log file
+2026-01-30 10:08:25.000 [INFO] Task message: Number of objects selected : 1631
+2026-01-30 10:08:25.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.SD.CrossPlatform.Library
+2026-01-30 10:08:25.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.SD.Domain.Library
+2026-01-30 10:08:25.000 [INFO] No associated log file
+2026-01-30 10:08:26.000 [INFO] Task message: Number of objects selected : 1583
+2026-01-30 10:08:26.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.SD.Domain.Library
+2026-01-30 10:08:26.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.SD.iOS
+2026-01-30 10:08:26.000 [INFO] No associated log file
+2026-01-30 10:08:26.000 [INFO] Task message: Number of objects selected : 5559
+2026-01-30 10:08:26.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.SD.iOS
+2026-01-30 10:08:26.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.SD.iOS.TestRunnerMaui
+2026-01-30 10:08:26.000 [INFO] No associated log file
+2026-01-30 10:08:26.000 [INFO] Task message: Number of objects selected : 533
+2026-01-30 10:08:26.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.SD.iOS.TestRunnerMaui
+2026-01-30 10:08:26.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.SDInt.Api
+2026-01-30 10:08:26.000 [INFO] No associated log file
+2026-01-30 10:08:26.000 [INFO] Task message: Number of objects selected : 734
+2026-01-30 10:08:26.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.SDInt.Api
+2026-01-30 10:08:26.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.SDInt.Business
+2026-01-30 10:08:26.000 [INFO] No associated log file
+2026-01-30 10:08:27.000 [INFO] Task message: Number of objects selected : 1488
+2026-01-30 10:08:27.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.SDInt.Business
+2026-01-30 10:08:27.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.SDInt.BusinessContracts
+2026-01-30 10:08:27.000 [INFO] No associated log file
+2026-01-30 10:08:27.000 [INFO] Task message: Number of objects selected : 477
+2026-01-30 10:08:27.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.SDInt.BusinessContracts
+2026-01-30 10:08:27.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.SDInt.DataModel
+2026-01-30 10:08:27.000 [INFO] No associated log file
+2026-01-30 10:08:27.000 [INFO] Task message: Number of objects selected : 1818
+2026-01-30 10:08:27.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.SDInt.DataModel
+2026-01-30 10:08:27.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.SDInt.DatabaseMigration
+2026-01-30 10:08:27.000 [INFO] No associated log file
+2026-01-30 10:08:27.000 [INFO] Task message: Number of objects selected : 57
+2026-01-30 10:08:27.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.SDInt.DatabaseMigration
+2026-01-30 10:08:27.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.SDInt.DomainModel
+2026-01-30 10:08:27.000 [INFO] No associated log file
+2026-01-30 10:08:27.000 [INFO] Task message: Number of objects selected : 1
+2026-01-30 10:08:27.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.SDInt.DomainModel
+2026-01-30 10:08:27.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.SDInt.Repository
+2026-01-30 10:08:27.000 [INFO] No associated log file
+2026-01-30 10:08:28.000 [INFO] Task message: Number of objects selected : 1060
+2026-01-30 10:08:28.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.SDInt.Repository
+2026-01-30 10:08:28.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.SDInt.RepositoryContracts
+2026-01-30 10:08:28.000 [INFO] No associated log file
+2026-01-30 10:08:28.000 [INFO] Task message: Number of objects selected : 320
+2026-01-30 10:08:28.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.SDInt.RepositoryContracts
+2026-01-30 10:08:28.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Mobile.Web
+2026-01-30 10:08:28.000 [INFO] No associated log file
+2026-01-30 10:08:28.000 [INFO] Task message: Number of objects selected : 55
+2026-01-30 10:08:28.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Mobile.Web
+2026-01-30 10:08:28.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Services.Admin
+2026-01-30 10:08:28.000 [INFO] No associated log file
+2026-01-30 10:08:28.000 [INFO] Task message: Number of objects selected : 357
+2026-01-30 10:08:28.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Services.Admin
+2026-01-30 10:08:28.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Services.Business
+2026-01-30 10:08:28.000 [INFO] No associated log file
+2026-01-30 10:08:28.000 [INFO] Task message: Number of objects selected : 21
+2026-01-30 10:08:28.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Services.Business
+2026-01-30 10:08:28.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Services.Business.Foundation
+2026-01-30 10:08:28.000 [INFO] No associated log file
+2026-01-30 10:08:28.000 [INFO] Task message: Number of objects selected : 37
+2026-01-30 10:08:28.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Services.Business.Foundation
+2026-01-30 10:08:28.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Services.Business.Utility
+2026-01-30 10:08:28.000 [INFO] No associated log file
+2026-01-30 10:08:29.000 [INFO] Task message: Number of objects selected : 14
+2026-01-30 10:08:29.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Services.Business.Utility
+2026-01-30 10:08:29.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Services.ClientUtils
+2026-01-30 10:08:29.000 [INFO] No associated log file
+2026-01-30 10:08:29.000 [INFO] Task message: Number of objects selected : 988
+2026-01-30 10:08:29.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Services.ClientUtils
+2026-01-30 10:08:29.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Services.Core
+2026-01-30 10:08:29.000 [INFO] No associated log file
+2026-01-30 10:08:29.000 [INFO] Task message: Number of objects selected : 695
+2026-01-30 10:08:29.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Services.Core
+2026-01-30 10:08:29.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Services.DataModel
+2026-01-30 10:08:29.000 [INFO] No associated log file
+2026-01-30 10:08:29.000 [INFO] Task message: Number of objects selected : 31
+2026-01-30 10:08:29.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Services.DataModel
+2026-01-30 10:08:29.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Services.DataModel.Foundation
+2026-01-30 10:08:29.000 [INFO] No associated log file
+2026-01-30 10:08:29.000 [INFO] Task message: Number of objects selected : 18
+2026-01-30 10:08:29.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Services.DataModel.Foundation
+2026-01-30 10:08:29.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Services.Database
+2026-01-30 10:08:29.000 [INFO] No associated log file
+2026-01-30 10:08:30.000 [INFO] Task message: Number of objects selected : 698
+2026-01-30 10:08:30.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Services.Database
+2026-01-30 10:08:30.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Services.Foundation
+2026-01-30 10:08:30.000 [INFO] No associated log file
+2026-01-30 10:08:30.000 [INFO] Task message: Number of objects selected : 85
+2026-01-30 10:08:30.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Services.Foundation
+2026-01-30 10:08:30.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Services.Mapper
+2026-01-30 10:08:30.000 [INFO] No associated log file
+2026-01-30 10:08:30.000 [INFO] Task message: Number of objects selected : 10
+2026-01-30 10:08:30.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Services.Mapper
+2026-01-30 10:08:30.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Services.Mapper.Utility
+2026-01-30 10:08:30.000 [INFO] No associated log file
+2026-01-30 10:08:30.000 [INFO] Task message: Number of objects selected : 23
+2026-01-30 10:08:30.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Services.Mapper.Utility
+2026-01-30 10:08:30.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Services.Migrator
+2026-01-30 10:08:30.000 [INFO] No associated log file
+2026-01-30 10:08:30.000 [INFO] Task message: Number of objects selected : 17
+2026-01-30 10:08:30.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Services.Migrator
+2026-01-30 10:08:30.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Services.Mvc
+2026-01-30 10:08:30.000 [INFO] No associated log file
+2026-01-30 10:08:31.000 [INFO] Task message: Number of objects selected : 126
+2026-01-30 10:08:31.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Services.Mvc
+2026-01-30 10:08:31.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Services.Repository
+2026-01-30 10:08:31.000 [INFO] No associated log file
+2026-01-30 10:08:31.000 [INFO] Task message: Number of objects selected : 13
+2026-01-30 10:08:31.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Services.Repository
+2026-01-30 10:08:31.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Services.Repository.Foundation
+2026-01-30 10:08:31.000 [INFO] No associated log file
+2026-01-30 10:08:31.000 [INFO] Task message: Number of objects selected : 18
+2026-01-30 10:08:31.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Services.Repository.Foundation
+2026-01-30 10:08:31.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Services.Repository.Utility
+2026-01-30 10:08:31.000 [INFO] No associated log file
+2026-01-30 10:08:31.000 [INFO] Task message: Number of objects selected : 40
+2026-01-30 10:08:31.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Services.Repository.Utility
+2026-01-30 10:08:31.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Services.Web:dmtdevmicrosofttechno.DotNetWebSiteProject
+2026-01-30 10:08:31.000 [INFO] No associated log file
+2026-01-30 10:08:31.000 [INFO] Task message: Number of objects selected : 8
+2026-01-30 10:08:31.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Services.Web:dmtdevmicrosofttechno.DotNetWebSiteProject
+2026-01-30 10:08:31.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Settings.Direct
+2026-01-30 10:08:31.000 [INFO] No associated log file
+2026-01-30 10:08:32.000 [INFO] Task message: Number of objects selected : 98
+2026-01-30 10:08:32.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Settings.Direct
+2026-01-30 10:08:32.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Settings.Mobile
+2026-01-30 10:08:32.000 [INFO] No associated log file
+2026-01-30 10:08:32.000 [INFO] Task message: Number of objects selected : 302
+2026-01-30 10:08:32.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Settings.Mobile
+2026-01-30 10:08:32.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Settings.P4CWorkflow
+2026-01-30 10:08:32.000 [INFO] No associated log file
+2026-01-30 10:08:32.000 [INFO] Task message: Number of objects selected : 29
+2026-01-30 10:08:32.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Settings.P4CWorkflow
+2026-01-30 10:08:32.000 [INFO] starting Task Compute Analysis Unit full content for FSI.Settings.ServiceDispatch
+2026-01-30 10:08:32.000 [INFO] No associated log file
+2026-01-30 10:08:32.000 [INFO] Task message: Number of objects selected : 165
+2026-01-30 10:08:32.000 [INFO] ending Task Compute Analysis Unit full content for FSI.Settings.ServiceDispatch
+2026-01-30 10:08:32.000 [INFO] starting Task Compute Analysis Unit full content for FSL.Mobile.FL.ImageFetching.FunctionApp
+2026-01-30 10:08:32.000 [INFO] No associated log file
+2026-01-30 10:08:33.000 [INFO] Task message: Number of objects selected : 23
+2026-01-30 10:08:33.000 [INFO] ending Task Compute Analysis Unit full content for FSL.Mobile.FL.ImageFetching.FunctionApp
+2026-01-30 10:08:33.000 [INFO] starting Task Compute Analysis Unit full content for FSL.Mobile.FL.ImageResizing.FunctionApp
+2026-01-30 10:08:33.000 [INFO] No associated log file
+2026-01-30 10:08:33.000 [INFO] Task message: Number of objects selected : 22
+2026-01-30 10:08:33.000 [INFO] ending Task Compute Analysis Unit full content for FSL.Mobile.FL.ImageResizing.FunctionApp
+2026-01-30 10:08:33.000 [INFO] starting Task Compute Analysis Unit full content for FSL.Mobile.FL.SQLitePreProcessor.FunctionApp
+2026-01-30 10:08:33.000 [INFO] No associated log file
+2026-01-30 10:08:33.000 [INFO] Task message: Number of objects selected : 37
+2026-01-30 10:08:33.000 [INFO] ending Task Compute Analysis Unit full content for FSL.Mobile.FL.SQLitePreProcessor.FunctionApp
+2026-01-30 10:08:33.000 [INFO] starting Task Run metrics calculation for .NET Analyzer (New) "My Source file based execution unit_599"
+2026-01-30 10:08:33.000 [INFO] No associated log file
+2026-01-30 10:08:35.000 [INFO] E:/CAST/8.3/anarun.exe -CONNECT_PROFILE('FSCASTDB01:2284,postgres on CastStorageService.fieldlog_castsa_local') -RUN_METRICS(301,242,1) -LOG('E:/CAST/PROGRAMDATA/CAST/Logs/FSI.Mobile.Castsa/Execute_Analysis_f_23504/MA_Smart_job_599-20260130-100833.castlog',USELOGFILE) -LARGESTORAGE('E:\CAST\PROGRAMDATA\CAST\CASTMS','E:\CAST\PROGRAMDATA\CAST\CASTMS','5638cc64ebca4739bfec838579680630\Scr708e2f84f1cb4715a523184a5a3da241') -LOGIN(,FOUNDATIONSOFT\svc_cast,) -APP(-NOGUI) -NOPROGRESS -EXIT
+2026-01-30 10:09:49.000 [INFO] Loading ini file: E:/CAST/TEMP/CAST/8.3/AMRunResult.INI
+2026-01-30 10:09:50.000 [INFO] Task message: No Task message
+2026-01-30 10:09:50.000 [INFO] ending Task Run metrics calculation for .NET Analyzer (New) "My Source file based execution unit_599"
+2026-01-30 10:09:50.000 [INFO] starting Task Compute dependency dataset
+2026-01-30 10:09:50.000 [INFO] No associated log file
+2026-01-30 10:09:55.000 [INFO] Task message: Number of objects selected : 204907
+2026-01-30 10:09:55.000 [INFO] ending Task Compute dependency dataset
+2026-01-30 10:09:55.000 [INFO] starting Task Run HTML5/Javascript Analyzer "HTML5_50952"
+2026-01-30 10:09:55.000 [INFO] Log file: E:/CAST/PROGRAMDATA/CAST/Logs/FSI.Mobile.Castsa/Execute_Analysis_f_23504/HTML5_50952-20260130-092122.castlog
+                          - JOBSETTINGS Path: E:\CAST\PROGRAMDATA\CAST\CASTMS\LISA\5638cc64ebca4739bfec838579680630\Scr21abd74940e2449198d3b500d9a49c67\JobSettings.xml
+2026-01-30 10:09:55.000 [INFO] E:/CAST/8.3/anarun.exe -CONNECT_PROFILE('FSCASTDB01:2284,postgres on CastStorageService.fieldlog_castsa_local') -RUN_AU(301,814069,'E:\CAST\PROGRAMDATA\CAST\CASTMS\LISA\5638cc64ebca4739bfec838579680630\Scr21abd74940e2449198d3b500d9a49c67\JobSettings.xml') -MANAGED(301) -SESSION_ID(814069) -LOG('E:/CAST/PROGRAMDATA/CAST/Logs/FSI.Mobile.Castsa/Execute_Analysis_f_23504/HTML5_50952-20260130-092122.castlog',TRUNCATE) -LARGESTORAGE('E:\CAST\PROGRAMDATA\CAST\CASTMS','E:\CAST\PROGRAMDATA\CAST\CASTMS','5638cc64ebca4739bfec838579680630/Scr21abd74940e2449198d3b500d9a49c67') -LOGIN(,FOUNDATIONSOFT\svc_cast,) -APP(-NOGUI) -FINAL_UPDATE -NOPROGRESS -EXIT
+2026-01-30 10:10:01.000 [INFO] About to run HTML5/Javascript Analyzer job 'HTML5_52447'.
+2026-01-30 10:38:35.000 [INFO] Execution date=2026/01/30 16:38
+2026-01-30 10:38:35.000 [INFO] Execution duration=0 days, 00 hours, 28 mins, 34 secs
+2026-01-30 10:38:35.000 [INFO] Execution result=success
+2026-01-30 10:38:36.000 [INFO] Loading ini file: E:/CAST/TEMP/CAST/8.3/AMRunResult814069.INI
+2026-01-30 10:38:36.000 [INFO] Task message: No Task message
+2026-01-30 10:38:36.000 [INFO] ending Task Run HTML5/Javascript Analyzer "HTML5_50952"
+2026-01-30 10:38:36.000 [INFO] starting Task Clean dependency dataset
+2026-01-30 10:38:36.000 [INFO] No associated log file
+2026-01-30 10:38:36.000 [INFO] Task message: No Task message
+2026-01-30 10:38:36.000 [INFO] ending Task Clean dependency dataset
+2026-01-30 10:38:36.000 [INFO] starting Task Compute Analysis Unit full content for HTML5
+2026-01-30 10:38:36.000 [INFO] No associated log file
+2026-01-30 10:38:39.000 [INFO] Task message: Number of objects selected : 18835
+2026-01-30 10:38:39.000 [INFO] ending Task Compute Analysis Unit full content for HTML5
+2026-01-30 10:38:39.000 [INFO] starting Task Run metrics calculation for HTML5/Javascript Analyzer "HTML5_50952"
+2026-01-30 10:38:39.000 [INFO] No associated log file
+2026-01-30 10:38:40.000 [INFO] E:/CAST/8.3/anarun.exe -CONNECT_PROFILE('FSCASTDB01:2284,postgres on CastStorageService.fieldlog_castsa_local') -RUN_METRICS(301,242,1) -LOG('E:/CAST/PROGRAMDATA/CAST/Logs/FSI.Mobile.Castsa/Execute_Analysis_f_23504/MA_HTML5_50952-20260130-103839.castlog',USELOGFILE) -LARGESTORAGE('E:\CAST\PROGRAMDATA\CAST\CASTMS','E:\CAST\PROGRAMDATA\CAST\CASTMS','5638cc64ebca4739bfec838579680630\Scr21abd74940e2449198d3b500d9a49c67') -LOGIN(,FOUNDATIONSOFT\svc_cast,) -APP(-NOGUI) -NOPROGRESS -EXIT
+2026-01-30 10:39:07.000 [INFO] Loading ini file: E:/CAST/TEMP/CAST/8.3/AMRunResult.INI
+2026-01-30 10:39:07.000 [INFO] Task message: No Task message
+2026-01-30 10:39:07.000 [INFO] ending Task Run metrics calculation for HTML5/Javascript Analyzer "HTML5_50952"
+2026-01-30 10:39:07.000 [INFO] Task message: No Task message
+2026-01-30 10:39:07.000 [INFO] ending Task Run analysis for 'FSI.Mobile.Castsa'
+2026-01-30 10:39:07.000 [INFO] starting Task Execute linker on FSI.Mobile.Castsa
+2026-01-30 10:39:07.000 [INFO] No associated log file
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to .NET  / .NET was added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from .NET  / .NET to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from Universal  / Universal to Universal  / Universal could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from Universal  / Universal to .NET  / .NET could not be added using Linker
+2026-01-30 10:39:07.000 [INFO] Dependency from Universal  / Universal to Universal  / Universal could not be added using Linker
+2026-01-30 10:40:02.000 [INFO] Task message: No Task message
+2026-01-30 10:40:02.000 [INFO] ending Task Execute linker on FSI.Mobile.Castsa
+2026-01-30 10:40:02.000 [INFO] starting Task Run CSV generation
+2026-01-30 10:40:02.000 [INFO] No associated log file
+2026-01-30 10:40:02.000 [INFO] E:/CAST/8.3/anarun.exe
+2026-01-30 10:40:02.000 [INFO] CSV running in new mode
+2026-01-30 10:40:49.000 [INFO] Task message: No Task message
+2026-01-30 10:40:49.000 [INFO] ending Task Run CSV generation
+2026-01-30 10:40:49.000 [INFO] starting Task Run extensions after analysis
+2026-01-30 10:40:49.000 [INFO] Log file: E:/CAST/PROGRAMDATA/CAST/Logs/FSI.Mobile.Castsa/Execute_Analysis_f_23504/ApplicationExtensions-20260130-092053.castlog
+2026-01-30 10:40:49.000 [INFO] E:/CAST/8.3/ThirdParty/Python34/python.exe E:\CAST\8.3/ThirdParty/Python34/Lib/site-packages/cast/application/internal/run_plugins.py --log E:/CAST/PROGRAMDATA/CAST/Logs/FSI.Mobile.Castsa/Execute_Analysis_f_23504/ApplicationExtensions-20260130-092053.castlog --application FSI.Mobile.Castsa --database postgresql --host FSCASTDB01 --port 2284 --kb-database-name postgres --user operator --password ****** --schema fieldlog_castsa_local --castdirectory E:\CAST\8.3 --event end_application --temporary E:\CAST\PROGRAMDATA\CAST\CASTMS\LTSA/5638cc64ebca4739bfec838579680630 --intermediate E:/CAST/PROGRAMDATA/CAST/CASTMS/LISA/5638cc64ebca4739bfec838579680630/ --report-path E:/CAST/PROGRAMDATA/CAST/CASTMS/LISA/5638cc64ebca4739bfec838579680630/reports_end_application.xml --mngt-database postgresql --mngt-host FSCASTDB01 --mngt-port 2284 --mngt-database-name postgres --mngt-user operator --mngt-password **** --mngt-schema fieldlog_castsa_mngt
+2026-01-30 10:40:50.000 [INFO] document saved
+2026-01-30 10:50:36.000 [INFO] No database update needed after RunPluginsAfterApplication
+2026-01-30 10:50:36.000 [INFO] Task message: No Task message
+2026-01-30 10:50:36.000 [INFO] ending Task Run extensions after analysis
+2026-01-30 10:50:36.000 [INFO] starting Task Run Copy Paste metrics calculation for FSI.Mobile.Castsa
+2026-01-30 10:50:36.000 [INFO] No associated log file
+2026-01-30 10:50:36.000 [INFO] starting Task Analyze Copy Paste code
+2026-01-30 10:50:36.000 [INFO] No associated log file
+2026-01-30 10:50:37.000 [INFO] Number of metric paths: 3
+2026-01-30 10:50:37.000 [INFO] Metric Path: E:\CAST\PROGRAMDATA\CAST\CASTMS\LISA\5638cc64ebca4739bfec838579680630\Scrab6bfd5d8ced46b0871fd1a1b111ab33
+2026-01-30 10:50:37.000 [INFO] Metric Path: E:\CAST\PROGRAMDATA\CAST\CASTMS\LISA\5638cc64ebca4739bfec838579680630\Scr708e2f84f1cb4715a523184a5a3da241
+2026-01-30 10:50:37.000 [INFO] Metric Path: E:\CAST\PROGRAMDATA\CAST\CASTMS\LISA\5638cc64ebca4739bfec838579680630\Scr21abd74940e2449198d3b500d9a49c67
+2026-01-30 10:50:37.000 [INFO] E:/CAST/8.3/NaturalMetricsRunner.exe -batch E:\CAST\PROGRAMDATA\CAST\CASTMS\LTSA/5638cc64ebca4739bfec838579680630/NaturalMetricsInput.txt -out E:\CAST\PROGRAMDATA\CAST\CASTMS\LISA\5638cc64ebca4739bfec838579680630\NaturalMetrics.datatransfer
+2026-01-30 10:50:37.000 [INFO] Number of metric paths: 3
+2026-01-30 10:50:37.000 [INFO] Metric Path: E:\CAST\PROGRAMDATA\CAST\CASTMS\LISA\5638cc64ebca4739bfec838579680630\Scrab6bfd5d8ced46b0871fd1a1b111ab33
+2026-01-30 10:50:37.000 [INFO] Metric Path: E:\CAST\PROGRAMDATA\CAST\CASTMS\LISA\5638cc64ebca4739bfec838579680630\Scr708e2f84f1cb4715a523184a5a3da241
+2026-01-30 10:50:37.000 [INFO] Metric Path: E:\CAST\PROGRAMDATA\CAST\CASTMS\LISA\5638cc64ebca4739bfec838579680630\Scr21abd74940e2449198d3b500d9a49c67
+2026-01-30 10:50:38.000 [INFO] Loading (1/3): E:\CAST\PROGRAMDATA\CAST\CASTMS\LISA\5638cc64ebca4739bfec838579680630\Scr21abd74940e2449198d3b500d9a49c67\dataset.castvector 2781vectors
+2026-01-30 10:50:38.000 [INFO] Loading (2/3): E:\CAST\PROGRAMDATA\CAST\CASTMS\LISA\5638cc64ebca4739bfec838579680630\Scrab6bfd5d8ced46b0871fd1a1b111ab33\dataset.castvector 149vectors
+2026-01-30 10:50:38.000 [INFO] Loading (3/3): E:\CAST\PROGRAMDATA\CAST\CASTMS\LISA\5638cc64ebca4739bfec838579680630\Scr708e2f84f1cb4715a523184a5a3da241\dataset.castvector 0vectors
+2026-01-30 10:50:38.000 [INFO] Loaded 2930 vectors
+2026-01-30 10:50:38.000 [INFO] Detecting copy/paste
+2026-01-30 10:50:38.000 [INFO] Start : Fri Jan 30 10:50:38 2026
+2026-01-30 10:50:38.000 [INFO] number of thread found : 4
+2026-01-30 10:50:38.000 [INFO] natural metrics launch with  : 4 thread
+2026-01-30 10:50:38.000 [INFO] End : Fri Jan 30 10:50:38 2026
+2026-01-30 10:50:38.000 [INFO] Detecting commented code
+2026-01-30 10:50:38.000 [INFO] Success
+2026-01-30 10:50:38.000 [INFO] Task message: No Task message
+2026-01-30 10:50:38.000 [INFO] ending Task Analyze Copy Paste code
+2026-01-30 10:50:38.000 [INFO] starting Task Save results to database
+2026-01-30 10:50:38.000 [INFO] No associated log file
+2026-01-30 10:50:38.000 [INFO] E:/CAST/8.3/XMLTODB.exe /f:E:\CAST\PROGRAMDATA\CAST\CASTMS\LISA\5638cc64ebca4739bfec838579680630\NaturalMetrics.datatransfer /c:E:/CAST/8.3/InstallScripts/Common/APPW/table_appw.xml /scp:naturalmetrics /src:xml /st:sql /cs:LIBPQ:FSCASTDB01:2284,postgres /u:operator /p:****** /db:fieldlog_castsa_local /no_bcp
+2026-01-30 10:50:38.000 [INFO] XML2DB running in legacy mode
+2026-01-30 10:50:39.000 [INFO] Transferring XML -> DB without using bulk copy: this may take a while...
+2026-01-30 10:50:39.000 [INFO] XMLtoDB: Opening a connection to <connection_string> 'LIBPQ:FSCASTDB01:2284,postgres' with login 'operator'...successful connection.
+2026-01-30 10:50:39.000 [INFO] [10:50:39] Table #  1 'OBJECTS_SIMILARITIES': starting transfer...
+2026-01-30 10:50:39.000 [INFO] [10:50:39] table #  1 'OBJECTS_SIMILARITIES': now transferred (     217 rows transferred in 00h 00m 00s 046ms ).
+2026-01-30 10:50:39.000 [INFO] [10:50:39] Whole transfer duration is 00h 00m 00s 046ms (for 217 rows).
+2026-01-30 10:50:39.000 [INFO] [10:50:39] Table #  2 'ObjInf': starting transfer...
+2026-01-30 10:50:39.000 [INFO] [10:50:39] table #  2 'ObjInf': now transferred (      49 rows transferred in 00h 00m 00s 016ms ).
+2026-01-30 10:50:39.000 [INFO] [10:50:39] Whole transfer duration is 00h 00m 00s 062ms (for 266 rows).
+2026-01-30 10:50:39.000 [INFO] XMLtoDB: Successful transfer (XML -> DB).
+2026-01-30 10:50:39.000 [INFO] Task message: No Task message
+2026-01-30 10:50:39.000 [INFO] ending Task Save results to database
+2026-01-30 10:50:39.000 [INFO] Task message: No Task message
+2026-01-30 10:50:39.000 [INFO] ending Task Run Copy Paste metrics calculation for FSI.Mobile.Castsa
+2026-01-30 10:50:39.000 [INFO] starting Task Run Dynamic Link Manager
+2026-01-30 10:50:39.000 [INFO] Log file: E:/CAST/PROGRAMDATA/CAST/Logs/FSI.Mobile.Castsa/Execute_Analysis_f_23504/DynamicLinkManager-20260130-092053.log
+2026-01-30 10:50:39.000 [INFO] [E:\CAST\8.3\DynamicLinks.CLI.exe, executeRules, --profile=fieldlog_castsa_mngt on CastStorageService _ FSCASTDB01:2284, --ruleFile=E:\CAST\PROGRAMDATA\CAST\CASTMS\LISA\5638cc64ebca4739bfec838579680630\ExecutionPlan.dlm.xml, --log=E:\CAST\PROGRAMDATA\CAST\Logs\FSI.Mobile.Castsa\Execute_Analysis_f_23504\DynamicLinkManager-20260130-092053.log]
+2026-01-30 10:50:40.000 [INFO] Task message: No Task message
+2026-01-30 10:50:40.000 [INFO] ending Task Run Dynamic Link Manager
+2026-01-30 10:50:40.000 [INFO] Task message: No Task message
+2026-01-30 10:50:40.000 [INFO] ending Task Application "FSI.Mobile.Castsa"
+2026-01-30 10:50:40.000 [INFO] starting Task Execution Summary
+2026-01-30 10:50:40.000 [INFO] No associated log file
+2026-01-30 10:50:40.000 [INFO] Task message: No Task message
+2026-01-30 10:50:40.000 [INFO] ending Task Execution Summary
+2026-01-30 10:50:40.000 [INFO] document saved
+2026-01-30 10:50:41.000 [INFO] document saved
+                          Execute Analysis for one or all applications (Duration: 5387489 ms)
+2026-01-30 10:50:41.000 [INFO] Saving document: Execute Analysis for one or all applications
+2026-01-30 10:50:41.000 [INFO] document saved
+2026-01-30 10:50:41.000 [INFO] Document saved: Execute Analysis for one or all applications (Duration: 121 ms)
+2026-01-30 10:50:41.000 [INFO] Return value: 0

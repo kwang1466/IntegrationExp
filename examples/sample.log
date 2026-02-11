@@ -1,0 +1,188 @@
+2026-01-30 09:20:33.000 [INFO] Downloading extensions
+2026-01-30 09:20:33.000 [INFO] Checking Extend connection settings
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.automaticlinksvalidator.1.0.19-funcrel' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.azure.dotnet.1.0.4-funcrel' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.consoleinformation.1.0.3-funcrel' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.coremetrics.1.0.4-funcrel' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.datacolumnaccess.2.2.4-funcrel' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.dmtdotnetnugetresourcesextractor.1.2.0-funcrel' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.dmtgenericfilediscoverer.1.0.7' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.dmtsqlfilediscoverer.1.0.5' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.dotnet.1.7.7-funcrel' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.dotnet.ado.1.1.7-funcrel' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.dotnet.config.tcc.1.4.0-funcrel' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.dotnet.dapper.1.0.11-funcrel' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.dotnet.missingtable.1.0.3-funcrel' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.dotnet.service.1.0.0-funcrel' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.dotnetweb.1.5.0-funcrel' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.entity.2.4.0-funcrel' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.html5.2.3.17-funcrel' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.internal.platform.0.9.35' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.java.config.tcc.1.3.1-funcrel' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.jee.1.3.27' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.jquery.2.3.12-funcrel' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.moduledefinitiontypes.1.0.2' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.nodejs.2.13.0-beta2' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.nodejs.missingtable.1.0.3-funcrel' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.nosqldotnet.1.8.8-funcrel' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.omg-ascqm-index.20250611.0.0-funcrel' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.qualitystandards.20260126.0.0-funcrel' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.reactjs.1.2.20-funcrel' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.securityanalyzer.1.1.7-funcrel' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.sqlanalyzer.3.8.0-beta3' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.systemlevelrules.1.1.5-funcrel' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.typescript.1.18.0-beta2' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.vuejs.1.4.0-funcrel' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.wbslinker.1.7.44' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.wcf.2.0.16-funcrel' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.angularjs.2.1.23-funcrel' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.webfilesdiscoverer.1.1.3' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.xset.1.0.1-funcrel' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.applicationinformation.1.0.2-funcrel' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.architecture.1.0.0-funcrel' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] 'com.castsoftware.asp.1.0.1' extension is already downloaded
+2026-01-30 09:20:34.000 [INFO] Cleaning up module corresponding to excluded folder in current run
+2026-01-30 09:20:34.000 [INFO] Module 'HTML5/Javascript' is valid
+2026-01-30 09:20:34.000 [INFO] Module 'SQL' is valid
+2026-01-30 09:20:34.000 [INFO] Updating module options
+2026-01-30 09:20:34.000 [INFO] Module 'DotNet' already exists
+2026-01-30 09:20:34.000 [INFO] Module 'HTML5/Javascript' already exists
+2026-01-30 09:20:34.000 [INFO] Module 'SQL' already exists
+2026-01-30 09:20:34.000 [INFO] Updating data safety checks files
+2026-01-30 09:20:34.000 [INFO] Running analysis
+2026-01-30 09:20:34.000 [INFO] Exporting console_information.json
+2026-01-30 09:20:34.000 [INFO] console_information.json exported to path E:\CAST\PROGRAMDATA\CAST\CASTMS\LISA\5638cc64ebca4739bfec838579680630\console_information.json
+2026-01-30 09:20:34.000 [INFO] Running cms command [CAST-MS-CLI.exe, -connectionProfile, fieldlog_castsa_mngt on CastStorageService _ FSCASTDB01:2284, -logFilePath, E:\CAST\PROGRAMDATA\CAST\Logs\FSI.Mobile.Castsa\CAST-MS-RunAnalysis-20260130-092034.log, -appli, FSI.Mobile.Castsa, -logRootPath, E:\CAST\PROGRAMDATA\CAST\Logs, -temporaryPath, E:\CAST\PROGRAMDATA\CAST\CASTMS, -workingPath, E:\CAST\PROGRAMDATA\CAST\CASTMS]
+Using arguments:
+	RunAnalysis
+	-connectionProfile: fieldlog_castsa_mngt on CastStorageService _ FSCASTDB01:2284
+	-logFilePath: E:\CAST\PROGRAMDATA\CAST\Logs\FSI.Mobile.Castsa\CAST-MS-RunAnalysis-20260130-092034.log
+	-appli: FSI.Mobile.Castsa
+	-logRootPath: E:\CAST\PROGRAMDATA\CAST\Logs
+	-temporaryPath: E:\CAST\PROGRAMDATA\CAST\CASTMS
+	-workingPath: E:\CAST\PROGRAMDATA\CAST\CASTMS
+Log file : E:\CAST\PROGRAMDATA\CAST\Logs\FSI.Mobile.Castsa\CAST-MS-RunAnalysis-20260130-092034.log
+Running action: Execute Analysis for one or all applications
+starting Task Synchronize Services
+starting Task Application "FSI.Mobile.Castsa"
+starting Task Run extensions before analysis
+starting Task Run analysis for 'FSI.Mobile.Castsa'
+starting Task Clean dependency dataset
+starting Task Run SQL Analyzer "AUTO-UA-SQL_50951"
+starting Task Compute Analysis Unit full content for AUTO-UA-SQL
+starting Task Run metrics calculation for SQL Analyzer "AUTO-UA-SQL_50951"
+starting Task Compute dependency dataset
+starting Task Run .NET Analyzer (New) "My Source file based execution unit_599"
+starting Task Clean dependency dataset
+starting Task Compute Analysis Unit full content for FSI.Services.Web
+starting Task Compute Analysis Unit full content for Demo
+starting Task Compute Analysis Unit full content for Demo
+starting Task Compute Analysis Unit full content for FSI.DataAccess.Common
+starting Task Compute Analysis Unit full content for FSI.EAccess.Data
+starting Task Compute Analysis Unit full content for FSI.EAccess.Web
+starting Task Compute Analysis Unit full content for FSI.Mobile.Automation.Library.API
+starting Task Compute Analysis Unit full content for FSI.Mobile.Automation.Library.UI
+starting Task Compute Analysis Unit full content for FSI.Mobile.BLL
+starting Task Compute Analysis Unit full content for FSI.Mobile.Common.Android.Library
+starting Task Compute Analysis Unit full content for FSI.Mobile.Common.Domain.Library
+starting Task Compute Analysis Unit full content for FSI.Mobile.Common.iOS.Library
+starting Task Compute Analysis Unit full content for FSI.Mobile.CrossPlatform.Common.Library
+starting Task Compute Analysis Unit full content for FSI.Mobile.DataModel
+starting Task Compute Analysis Unit full content for FSI.Mobile.DomainModel
+starting Task Compute Analysis Unit full content for FSI.Mobile.FL.Android
+starting Task Compute Analysis Unit full content for FSI.Mobile.FL.Android.Shared
+starting Task Compute Analysis Unit full content for FSI.Mobile.FL.Android.TestRunner
+starting Task Compute Analysis Unit full content for FSI.Mobile.FL.Api
+starting Task Compute Analysis Unit full content for FSI.Mobile.FL.CrossPlatform.Library
+starting Task Compute Analysis Unit full content for FSI.Mobile.FL.CrossPlatform.Library.Tests.Integration
+starting Task Compute Analysis Unit full content for FSI.Mobile.FL.Domain.Library
+starting Task Compute Analysis Unit full content for FSI.Mobile.FL.Help.API
+starting Task Compute Analysis Unit full content for FSI.Mobile.FL.iOS
+starting Task Compute Analysis Unit full content for FSI.Mobile.FL.iOS.TestRunnerMaui
+starting Task Compute Analysis Unit full content for FSI.Mobile.FLInt.Api
+starting Task Compute Analysis Unit full content for FSI.Mobile.FLInt.Business
+starting Task Compute Analysis Unit full content for FSI.Mobile.FLInt.BusinessContracts
+starting Task Compute Analysis Unit full content for FSI.Mobile.FLInt.DataModel
+starting Task Compute Analysis Unit full content for FSI.Mobile.FLInt.Proxy
+starting Task Compute Analysis Unit full content for FSI.Mobile.FLInt.Repository
+starting Task Compute Analysis Unit full content for FSI.Mobile.FLInt.RepositoryContracts
+starting Task Compute Analysis Unit full content for FSI.Mobile.Repository
+starting Task Compute Analysis Unit full content for FSI.Mobile.SD.Android
+starting Task Compute Analysis Unit full content for FSI.Mobile.SD.Android.Shared
+starting Task Compute Analysis Unit full content for FSI.Mobile.SD.Android.TestRunner
+starting Task Compute Analysis Unit full content for FSI.Mobile.SD.Api
+starting Task Compute Analysis Unit full content for FSI.Mobile.SD.CrossPlatform.Library
+starting Task Compute Analysis Unit full content for FSI.Mobile.SD.Domain.Library
+starting Task Compute Analysis Unit full content for FSI.Mobile.SD.iOS
+starting Task Compute Analysis Unit full content for FSI.Mobile.SD.iOS.TestRunnerMaui
+starting Task Compute Analysis Unit full content for FSI.Mobile.SDInt.Api
+starting Task Compute Analysis Unit full content for FSI.Mobile.SDInt.Business
+starting Task Compute Analysis Unit full content for FSI.Mobile.SDInt.BusinessContracts
+starting Task Compute Analysis Unit full content for FSI.Mobile.SDInt.DataModel
+starting Task Compute Analysis Unit full content for FSI.Mobile.SDInt.DatabaseMigration
+starting Task Compute Analysis Unit full content for FSI.Mobile.SDInt.DomainModel
+starting Task Compute Analysis Unit full content for FSI.Mobile.SDInt.Repository
+starting Task Compute Analysis Unit full content for FSI.Mobile.SDInt.RepositoryContracts
+starting Task Compute Analysis Unit full content for FSI.Mobile.Web
+starting Task Compute Analysis Unit full content for FSI.Services.Admin
+starting Task Compute Analysis Unit full content for FSI.Services.Business
+starting Task Compute Analysis Unit full content for FSI.Services.Business.Foundation
+starting Task Compute Analysis Unit full content for FSI.Services.Business.Utility
+starting Task Compute Analysis Unit full content for FSI.Services.ClientUtils
+starting Task Compute Analysis Unit full content for FSI.Services.Core
+starting Task Compute Analysis Unit full content for FSI.Services.DataModel
+starting Task Compute Analysis Unit full content for FSI.Services.DataModel.Foundation
+starting Task Compute Analysis Unit full content for FSI.Services.Database
+starting Task Compute Analysis Unit full content for FSI.Services.Foundation
+starting Task Compute Analysis Unit full content for FSI.Services.Mapper
+starting Task Compute Analysis Unit full content for FSI.Services.Mapper.Utility
+starting Task Compute Analysis Unit full content for FSI.Services.Migrator
+starting Task Compute Analysis Unit full content for FSI.Services.Mvc
+starting Task Compute Analysis Unit full content for FSI.Services.Repository
+starting Task Compute Analysis Unit full content for FSI.Services.Repository.Foundation
+starting Task Compute Analysis Unit full content for FSI.Services.Repository.Utility
+starting Task Compute Analysis Unit full content for FSI.Services.Web:dmtdevmicrosofttechno.DotNetWebSiteProject
+starting Task Compute Analysis Unit full content for FSI.Settings.Direct
+starting Task Compute Analysis Unit full content for FSI.Settings.Mobile
+starting Task Compute Analysis Unit full content for FSI.Settings.P4CWorkflow
+starting Task Compute Analysis Unit full content for FSI.Settings.ServiceDispatch
+starting Task Compute Analysis Unit full content for FSL.Mobile.FL.ImageFetching.FunctionApp
+starting Task Compute Analysis Unit full content for FSL.Mobile.FL.ImageResizing.FunctionApp
+starting Task Compute Analysis Unit full content for FSL.Mobile.FL.SQLitePreProcessor.FunctionApp
+starting Task Run metrics calculation for .NET Analyzer (New) "My Source file based execution unit_599"
+starting Task Compute dependency dataset
+starting Task Run HTML5/Javascript Analyzer "HTML5_50952"
+starting Task Clean dependency dataset
+starting Task Compute Analysis Unit full content for HTML5
+starting Task Run metrics calculation for HTML5/Javascript Analyzer "HTML5_50952"
+starting Task Execute linker on FSI.Mobile.Castsa
+starting Task Run CSV generation
+starting Task Run extensions after analysis
+starting Task Run Copy Paste metrics calculation for FSI.Mobile.Castsa
+starting Task Analyze Copy Paste code
+starting Task Save results to database
+starting Task Run Dynamic Link Manager
+starting Task Execution Summary
+Saving document: Execute Analysis for one or all applications
+Document saved: Execute Analysis for one or all applications (Duration: 121 ms)
+Return value: 0
+2026-01-30 10:50:42.000 [INFO] Running augmented discoverer
+2026-01-30 10:50:42.971 [INFO] Augmented-discoverer 0.2.1
+2026-01-30 10:50:42.971 [INFO] Copyright (C) 2020 CAST
+2026-01-30 10:50:42.971 [INFO] Connecting to FSCASTDB01:2284 schema 'fieldlog_castsa_local' database 'postgres'...
+2026-01-30 10:50:55.279 [INFO] Connected.
+2026-01-30 10:51:04.891 [INFO] Extraction successfully done.
+Found application :  FSI.Mobile.Castsa
+Executing queries to get list of languages and frameworks in your application...
+language or framework found:  C#
+language or framework found:  AngularJS
+language or framework found:  HTML
+language or framework found:  SQL
+Done.
+Executing queries to get links from your application...
+Done.
+Comparing with previous graphviz...
+Done.
+Generating output...
+Done.
+2026-01-30 10:51:05.000 [INFO] Updating the analysis report
