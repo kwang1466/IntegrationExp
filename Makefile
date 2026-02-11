@@ -1,4 +1,14 @@
-# Makefile for CAST Log Analyzer (Windows MinGW)
+# Makefile for CAST Log Analyzer (Cross-platform: Windows MinGW/Linux)
+# Note: On Windows, use MinGW/MSYS environment with standard Unix commands
+
+# Detect operating system for informational purposes
+ifeq ($(OS),Windows_NT)
+    DETECTED_OS := Windows
+    TARGET_EXT := .exe
+else
+    DETECTED_OS := $(shell uname -s)
+    TARGET_EXT :=
+endif
 
 # Compiler and flags
 CC = gcc
@@ -11,8 +21,13 @@ INC_DIR = include
 BUILD_DIR = build
 BIN_DIR = bin
 
+# Use Unix-style commands (available in MinGW/MSYS on Windows)
+RM = rm -rf
+MKDIR = mkdir -p
+COPY = cp
+
 # Target executable
-TARGET = $(BIN_DIR)/castlog_analyzer.exe
+TARGET = $(BIN_DIR)/castlog_analyzer$(TARGET_EXT)
 
 # Source and object files
 SOURCES = $(wildcard $(SRC_DIR)/*.c)
@@ -23,8 +38,8 @@ all: directories $(TARGET)
 
 # Create necessary directories
 directories:
-	@mkdir -p $(BUILD_DIR)
-	@mkdir -p $(BIN_DIR)
+	@$(MKDIR) $(BUILD_DIR)
+	@$(MKDIR) $(BIN_DIR)
 
 # Link object files to create executable
 $(TARGET): $(OBJECTS)
@@ -40,7 +55,7 @@ $(BUILD_DIR)/%.o: $(SRC_DIR)/%.c
 # Clean build artifacts
 clean:
 	@echo Cleaning build artifacts...
-	@rm -rf $(BUILD_DIR) $(BIN_DIR)
+	@$(RM) $(BUILD_DIR) $(BIN_DIR)
 	@echo Clean complete
 
 # Rebuild everything
@@ -53,8 +68,21 @@ run: $(TARGET)
 # Install (copy to system directory - optional)
 install: $(TARGET)
 	@echo Installing $(TARGET)...
-	@copy $(TARGET) C:\Windows\System32\
+ifeq ($(DETECTED_OS),Windows)
+	@$(COPY) $(TARGET) /c/Windows/System32/
+else
+	@sudo $(COPY) $(TARGET) /usr/local/bin/
+endif
 	@echo Installation complete
+
+# Show system info
+info:
+	@echo System Information:
+	@echo   OS: $(DETECTED_OS)
+	@echo   CC: $(CC)
+	@echo   Target: $(TARGET)
+	@echo   Build Dir: $(BUILD_DIR)
+	@echo   Bin Dir: $(BIN_DIR)
 
 # Show help
 help:
@@ -64,7 +92,8 @@ help:
 	@echo   rebuild  - Clean and build
 	@echo   run      - Run the program with -h
 	@echo   install  - Install to system directory
+	@echo   info     - Show system information
 	@echo   help     - Show this help message
 
 # Phony targets
-.PHONY: all clean rebuild run install help directories
+.PHONY: all clean rebuild run install info help directories
