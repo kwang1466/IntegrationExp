@@ -145,8 +145,11 @@ make
 
 ## Documentation
 
+- **[Build Guide](docs/BUILD_GUIDE.md)** - Building and compilation instructions ⭐ NEW
 - **[User Guide](docs/USER_GUIDE.md)** - Comprehensive usage guide with examples
 - **[Project Summary](docs/PROJECT_SUMMARY.md)** - Development timeline and technical details
+- **[Code Traceability](docs/CODE_JIRA_TRACEABILITY.md)** - Code to Jira mapping ⭐ NEW
+- **[Status Summary](docs/JIRA_STATUS_SUMMARY.md)** - Project status and progress ⭐ NEW
 
 ## Development
 
