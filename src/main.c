@@ -1,10 +1,11 @@
 #include "log_parser.h"
 #include "filter.h"
+#include "export.h"
 #include <dirent.h>
 #include <sys/stat.h>
 
 void print_usage(const char* program_name) {
-    printf("CAST Log Analyzer v2.0\n\n");
+    printf("CAST Log Analyzer v3.0\n\n");
     printf("Usage: %s [OPTIONS]\n\n", program_name);
     printf("Options:\n");
     printf("  -f <file>      Analyze a single log file\n");
@@ -14,12 +15,16 @@ void print_usage(const char* program_name) {
     printf("  -k <keyword>   Filter by keyword (case-insensitive)\n");
     printf("  -s <time>      Start time filter (YYYY-MM-DD HH:MM:SS.mmm)\n");
     printf("  -e <time>      End time filter (YYYY-MM-DD HH:MM:SS.mmm)\n");
+    printf("  --csv <file>   Export statistics to CSV\n");
+    printf("  --json <file>  Export statistics to JSON\n");
+    printf("  --export-logs <file>  Export log entries to CSV\n");
     printf("  -h, --help     Show this help message\n\n");
     printf("Examples:\n");
     printf("  %s -f analyze.log\n", program_name);
     printf("  %s -d ./logs -o report.txt\n", program_name);
-    printf("  %s -f analyze.log -l ERROR\n", program_name);
-    printf("  %s -f analyze.log -k \"SQL Analyzer\"\n", program_name);
+    printf("  %s -f analyze.log -l ERROR --csv stats.csv\n", program_name);
+    printf("  %s -f analyze.log -k \"SQL\" --export-logs filtered.csv\n", program_name);
+    printf("  %s -d ./logs --json analysis.json\n", program_name);
     printf("\n");
 }
 
@@ -77,6 +82,9 @@ int main(int argc, char* argv[]) {
     const char* input_file = NULL;
     const char* input_dir = NULL;
     const char* output_file = NULL;
+    const char* csv_file = NULL;
+    const char* json_file = NULL;
+    const char* export_logs_file = NULL;
 
     /* Initialize filter */
     FilterConfig filter;
@@ -107,6 +115,12 @@ int main(int argc, char* argv[]) {
             strncpy(filter.end_time, argv[++i], sizeof(filter.end_time) - 1);
             filter.use_time_filter = 1;
             use_filter = 1;
+        } else if (strcmp(argv[i], "--csv") == 0 && i + 1 < argc) {
+            csv_file = argv[++i];
+        } else if (strcmp(argv[i], "--json") == 0 && i + 1 < argc) {
+            json_file = argv[++i];
+        } else if (strcmp(argv[i], "--export-logs") == 0 && i + 1 < argc) {
+            export_logs_file = argv[++i];
         } else if (strcmp(argv[i], "-h") == 0 || strcmp(argv[i], "--help") == 0) {
             print_usage(argv[0]);
             return 0;
@@ -181,6 +195,23 @@ int main(int argc, char* argv[]) {
 
     if (output != stdout) {
         fclose(output);
+    }
+
+    /* Export to CSV if requested */
+    if (csv_file) {
+        export_stats_to_csv(&stats, csv_file);
+    }
+
+    /* Export to JSON if requested */
+    if (json_file) {
+        export_stats_to_json(&stats, json_file);
+    }
+
+    /* Export log entries to CSV if requested */
+    if (export_logs_file && input_file) {
+        export_log_entries_to_csv(input_file, export_logs_file, filter_ptr);
+    } else if (export_logs_file && !input_file) {
+        fprintf(stderr, "Warning: --export-logs requires -f option (single file)\n");
     }
 
     cleanup_stats(&stats);

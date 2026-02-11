@@ -1,0 +1,62 @@
+{
+  "summary": {
+    "total_lines": 940,
+    "info_count": 939,
+    "warning_count": 0,
+    "error_count": 0,
+    "start_time": "2026-01-30 09:21:47.290",
+    "end_time": "2026-01-30 09:24:58.515",
+    "duration_seconds": 191.22,
+    "duration_minutes": 3.19
+  },
+  "analyzers": [
+    {
+      "name": "SQL Analyzer",
+      "version": "3.8.0-beta3",
+      "execution_count": 1
+    }
+  ],
+  "extensions": [
+    "com.castsoftware.angularjs",
+    "com.castsoftware.applicationinformation",
+    "com.castsoftware.architecture",
+    "com.castsoftware.asp",
+    "com.castsoftware.automaticlinksvalidator",
+    "com.castsoftware.azure.dotnet",
+    "com.castsoftware.datacolumnaccess",
+    "com.castsoftware.dmtdotnetnugetresourcesextractor",
+    "com.castsoftware.dotnet",
+    "com.castsoftware.dotnet.config.tcc",
+    "com.castsoftware.dotnet.dapper",
+    "com.castsoftware.dotnet.service",
+    "com.castsoftware.java.config.tcc",
+    "com.castsoftware.sqlanalyzer",
+    "com.castsoftware.systemlevelrules",
+    "com.castsoftware.typescript",
+    "com.castsoftware.vuejs",
+    "com.castsoftware.wbslinker",
+    "com.castsoftware.wcf",
+    "com.castsoftware.webfilesdiscoverer",
+    "com.castsoftware.xset",
+    "com.castsoftware.consoleinformation",
+    "com.castsoftware.coremetrics",
+    "com.castsoftware.dmtgenericfilediscoverer",
+    "com.castsoftware.dmtsqlfilediscoverer",
+    "com.castsoftware.dotnet.ado",
+    "com.castsoftware.dotnet.missingtable",
+    "com.castsoftware.dotnetweb",
+    "com.castsoftware.entity",
+    "com.castsoftware.html5",
+    "com.castsoftware.internal.platform",
+    "com.castsoftware.jee",
+    "com.castsoftware.jquery",
+    "com.castsoftware.moduledefinitiontypes",
+    "com.castsoftware.nodejs",
+    "com.castsoftware.nodejs.missingtable",
+    "com.castsoftware.nosqldotnet",
+    "com.castsoftware.omg-ascqm-index",
+    "com.castsoftware.qualitystandards",
+    "com.castsoftware.reactjs",
+    "com.castsoftware.securityanalyzer"
+  ]
+}
